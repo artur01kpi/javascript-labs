@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гра «Нісенітниця»</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Нісенітниця</h1>
+      <span id="progress-badge" class="badge">Питання 1 з 8</span>
+    </header>
+
+    <section id="question-screen" class="card">
+      <label id="question-label" for="answer-input" class="question-label">Хто?</label>
+      <input
+        id="answer-input"
+        type="text"
+        class="answer-input"
+        placeholder="Введіть відповідь..."
+        autocomplete="off"
+      />
+      <p id="error-text" class="error-text hidden">Введіть хоча б коротку відповідь.</p>
+
+      <div class="actions">
+        <button id="back-btn" type="button" class="btn btn-secondary">Назад</button>
+        <button id="next-btn" type="button" class="btn">Далі</button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="card hidden">
+      <h2 id="story-title" class="story-title"></h2>
+      <p id="story-sentence" class="story-sentence"></p>
+      <div class="actions">
+        <button id="restart-btn" type="button" class="btn">Почати спочатку</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
